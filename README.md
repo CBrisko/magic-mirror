@@ -12,7 +12,7 @@ Early build — work in progress.
 ## What it does
 
 - **Weather** on the main panel.
-- - **Morning bus schedule** — the timing that decides when I have to leave.
+- **Morning bus schedule** — the timing that decides when I have to leave.
 - **Always-on display**, driven locally.
 
 ## Hardware
