@@ -19,7 +19,7 @@ Early build — work in progress.
 
 - Raspberry Pi
 - Repurposed display
-- 2 way glass or film (im trying it with film first, because its significantly cheaper
+- 2 way glass or film (im trying it with film first, because its significantly cheaper)
 
 ## Why
 
